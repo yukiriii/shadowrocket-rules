@@ -1,0 +1,2 @@
+# shadowrocket-rules
+Shadowrocket 超精细全流媒体与全平台分流配置及每日自动构建模块
