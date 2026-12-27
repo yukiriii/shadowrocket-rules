@@ -1,0 +1,32 @@
+# 强制直连追加列表（学习并优化自 GMOogway/shadowrocket-rules）
+# 支持格式：
+#   example.com              -> DOMAIN-SUFFIX,example.com,DIRECT
+#   full:a.example.com       -> DOMAIN,a.example.com,DIRECT
+#   keyword:foo              -> DOMAIN-KEYWORD,foo,DIRECT
+#   ip-cidr:192.168.0.0/16   -> IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+#   或直接写标准 Shadowrocket 规则（不带末尾策略名，自动补 DIRECT）
+
+# Apple 联网检测与基础服务
+full:captive.apple.com
+icloud.com
+apple.com
+app-measurement.com
+
+# 国内常用防误杀与加密 DNS
+alidns.com
+doh.pub
+dns.pub
+juejin.cn
+full:chat1.jd.com
+ip125.com
+tzfile.com
+
+# 国内常见网银/政务防代理异常
+ccb.com
+abchina.com.cn
+psbc.com
+icbc.com.cn
+boc.cn
+cmbchina.com
+95598.cn
+sgcc.com.cn

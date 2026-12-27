@@ -1,0 +1,66 @@
+# 强制代理追加列表（用于通用 sr_proxy_list.sgmodule，融合并修正自 GMOogway/shadowrocket-rules）
+# 修复了原仓库 OMAIN-SUFFIX,bing.net 拼写错误，并为 IP-CIDR 补齐 no-resolve 提升性能
+
+# Telegram IP 段
+ip-cidr:67.198.55.0/24
+ip-cidr:91.105.192.0/23
+ip-cidr:91.108.4.0/22
+ip-cidr:91.108.8.0/22
+ip-cidr:91.108.12.0/22
+ip-cidr:91.108.16.0/22
+ip-cidr:91.108.20.0/22
+ip-cidr:91.108.56.0/22
+ip-cidr:109.239.140.0/24
+ip-cidr:149.154.160.0/20
+ip-cidr:149.154.164.0/22
+ip-cidr:149.154.168.0/22
+ip-cidr:149.154.172.0/22
+ip-cidr:185.76.151.0/24
+
+# Gmail / Google Voice IP 段
+ip-cidr:74.125.0.0/16
+ip-cidr:74.125.23.127/32
+
+# WhatsApp IP 段
+ip-cidr:18.194.0.0/15
+ip-cidr:34.224.0.0/12
+
+# TikTok 补充
+DOMAIN,lf16-effectcdn.byteeffecttos-g.com
+DOMAIN,lf16-pkgcdn.pitaya-clientai.com
+DOMAIN,p16-tiktokcdn-com.akamaized.net
+DOMAIN-SUFFIX,bytedapm.com
+DOMAIN-SUFFIX,bytegecko-i18n.com
+DOMAIN-SUFFIX,bytegecko.com
+DOMAIN-SUFFIX,byteoversea.com
+DOMAIN-SUFFIX,capcut.com
+DOMAIN-SUFFIX,ibytedtos.com
+DOMAIN-SUFFIX,ibyteimg.com
+DOMAIN-SUFFIX,ipstatp.com
+DOMAIN-SUFFIX,isnssdk.com
+DOMAIN-SUFFIX,muscdn.com
+DOMAIN-SUFFIX,musical.ly
+DOMAIN-SUFFIX,sgpstatp.com
+DOMAIN-SUFFIX,tik-tokapi.com
+DOMAIN-SUFFIX,tiktok.com
+DOMAIN-SUFFIX,tiktokcdn-us.com
+DOMAIN-SUFFIX,tiktokcdn.com
+DOMAIN-SUFFIX,tiktokd.net
+DOMAIN-SUFFIX,tiktokd.org
+DOMAIN-SUFFIX,tiktokmusic.app
+DOMAIN-SUFFIX,tiktokv.com
+DOMAIN-KEYWORD,tiktok
+USER-AGENT,TikTok*
+
+# Bing & OneDrive（修复原仓库拼写错误）
+DOMAIN-SUFFIX,bing.com
+DOMAIN-SUFFIX,bing.net
+DOMAIN-SUFFIX,bingads.com
+DOMAIN-SUFFIX,bingsandbox.com
+DOMAIN-SUFFIX,bingvisualsearch.com
+DOMAIN-SUFFIX,1drv.com
+DOMAIN-SUFFIX,onedrive.com
+DOMAIN-SUFFIX,onedrive.live.com
+DOMAIN-SUFFIX,sharepoint.com
+DOMAIN-SUFFIX,sharepointonline.com
+DOMAIN-SUFFIX,storage.live.com

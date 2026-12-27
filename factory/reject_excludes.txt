@@ -1,0 +1,55 @@
+# 去广告严格防误杀白名单（任何广告上游包含这些域名时自动剔除）
+# 保障 Apple / Microsoft / OpenAI / Claude / Gemini / Cloudflare / 登录认证与支付完全可用
+app-measurement.com
+icloud.com
+apple.com
+microsoft.com
+microsoftonline.com
+office365.com
+live.com
+msn.com
+bing.com
+github.com
+githubusercontent.com
+jsdelivr.net
+# AI 服务与认证/风控依赖（防止 ChatGPT / Claude / Gemini 无法登录或白屏）
+openai.com
+chatgpt.com
+oaistatic.com
+oaiusercontent.com
+anthropic.com
+claude.ai
+gemini.google.com
+aistudio.google.com
+antigravity.google
+generativelanguage.googleapis.com
+x.ai
+grok.com
+cursor.com
+cursor.sh
+perplexity.ai
+featuregates.org
+statsigapi.net
+statsig.com
+statsigcdn.com
+datadoghq.com
+datadoghq.eu
+browser-intake-datadoghq.com
+launchdarkly.com
+challenges.cloudflare.com
+arkoselabs.com
+auth0.com
+identrust.com
+livekit.cloud
+sentry.io
+intercom.io
+intercomcdn.com
+stripe.com
+paypal.com
+# 国内正常业务防误杀
+full:chat1.jd.com
+juejin.cn
+alidns.com
+doh.pub
+dns.pub
+captive.apple.com
