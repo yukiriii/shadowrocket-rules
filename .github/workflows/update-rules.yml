@@ -1,0 +1,48 @@
+name: 每日自动构建与更新小火箭规则模块
+
+on:
+  schedule:
+    # 每天 UTC 22:00（北京时间次日 06:00）自动构建并提交最新规则
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - 'factory/**'
+      - 'scripts/build_rules.py'
+      - 'config/**'
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 拉取仓库代码
+        uses: actions/checkout@v4
+
+      - name: 配置 Python 环境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 执行规则构建、剪枝与语法校验
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python3 scripts/build_rules.py
+
+      - name: 提交并推送最新模块与统计
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add modules/ build_stats.json README.md
+          if git diff --cached --quiet; then
+            echo "今日上游规则无变化，跳过提交。"
+          else
+            TZ=Asia/Shanghai date_str=$(date '+%Y-%m-%d %H:%M')
+            git commit -m "chore(rules): 自动构建更新规则模块 (${date_str} CST)"
+            git push
+          fi
