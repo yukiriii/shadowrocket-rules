@@ -1,0 +1,7 @@
+#!name=屏蔽 HTTP3/QUIC (防油管断流)
+#!desc=Updated:12-27 17:41 | 屏蔽 UDP 443 强制回退 TCP/HTTP2，缓解弱网下 YouTube 转圈卡顿
+#!homepage=https://github.com/yukiriii/shadowrocket-rules
+#!system=ios
+
+[Rule]
+AND,((PROTOCOL,UDP),(DST-PORT,443)),REJECT-NO-DROP
