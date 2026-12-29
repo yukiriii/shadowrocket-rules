@@ -1,5 +1,5 @@
 #!name=去广告精简版 (旗舰策略组专用)
-#!desc=Rules:931 Updated:12-28 09:54 Publisher:yukiriii | 绑定「🛡️ 广告拦截」可一键开关
+#!desc=Rules:929 Updated:12-29 12:06 Publisher:yukiriii | 绑定「🛡️ 广告拦截」可一键开关
 #!homepage=https://github.com/yukiriii/shadowrocket-rules
 #!system=ios
 
@@ -110,7 +110,6 @@ DOMAIN-SUFFIX,ads.adfunlink.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,ads.auctions.yahoo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,ads.cup.com.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,ads.finance.yahoo.com,🛡️ 广告拦截
-DOMAIN-SUFFIX,ads.google.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,ads.huan.tv,🛡️ 广告拦截
 DOMAIN-SUFFIX,ads.huantest.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,ads.icloseli.cn,🛡️ 广告拦截
@@ -139,7 +138,6 @@ DOMAIN-SUFFIX,adse.test.ximalaya.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adse.wsa.ximalaya.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adse.ximalaya.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adsebs.ximalaya.com,🛡️ 广告拦截
-DOMAIN-SUFFIX,adsense.google.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,adservice.google.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adservice.sigmob.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,adserviceretry.kugou.com,🛡️ 广告拦截
@@ -220,6 +218,7 @@ DOMAIN-SUFFIX,analytics.query.yahoo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analytics.rayjump.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analytics.s3.amazonaws.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analytics.tiktok.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,analytics.us.tiktok.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analytics.woozooo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analyticsengine.s3.amazonaws.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analyze.lemurbrowser.com,🛡️ 广告拦截
@@ -411,7 +410,6 @@ DOMAIN-SUFFIX,g.dtv.cn.miaozhen.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,g2.ganjing.world,🛡️ 广告拦截
 DOMAIN-SUFFIX,game.loveota.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,gdfp.gifshow.com,🛡️ 广告拦截
-DOMAIN-SUFFIX,gemini.yahoo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,geo.yahoo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,geo2.adobe.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,gepush.com,🛡️ 广告拦截

@@ -1,5 +1,5 @@
 #!name=海外代理列表 (PROXY)
-#!desc=Rules:26765 Updated:12-28 09:54 Publisher:yukiriii | GFW+Loyalsoldier+全AI+AppleAI+TG IP
+#!desc=Rules:26775 Updated:12-29 12:06 Publisher:yukiriii | GFW+Loyalsoldier+全AI+AppleAI+TG IP
 #!homepage=https://github.com/yukiriii/shadowrocket-rules
 #!system=ios
 
@@ -14,7 +14,6 @@ DOMAIN,aurora-customization-usw2.lithium.com,PROXY
 DOMAIN,bbs.boingboing.net,PROXY
 DOMAIN,beck-online.beck.de,PROXY
 DOMAIN,blizzard.nefficient.co.kr,PROXY
-DOMAIN,browser-intake-datadoghq.com,PROXY
 DOMAIN,bybit.ada.support,PROXY
 DOMAIN,cbsi.live.ott.irdeto.com,PROXY
 DOMAIN,cbsplaylistserver.aws.syncbak.com,PROXY
@@ -40,7 +39,6 @@ DOMAIN,gog-cdn-lumen.secure2.footprint.net,PROXY
 DOMAIN,hb4bbbbb.pmhcjk.com,PROXY
 DOMAIN,holoxx.f5.si,PROXY
 DOMAIN,hpstore.corpmerchandise.com,PROXY
-DOMAIN,http-intake.logs.us5.datadoghq.com,PROXY
 DOMAIN,hub.slarker.me,PROXY
 DOMAIN,i.jeded.com,PROXY
 DOMAIN,imperial.insendi.com,PROXY
@@ -68,15 +66,9 @@ DOMAIN,ntppool1.time.nl,PROXY
 DOMAIN,ntppool2.time.nl,PROXY
 DOMAIN,ood.opsource.net,PROXY
 DOMAIN,openai-api.arkoselabs.com,PROXY
-DOMAIN,openai.qualtrics.com,PROXY
 DOMAIN,public-us-pingsx.api.clonoth.com,PROXY
 DOMAIN,q676790b.pmhcjk.com,PROXY
-DOMAIN,report.ap.yandex-net.ru,PROXY
 DOMAIN,rink.hockeyapp.net,PROXY
-DOMAIN,roovza-launches.appsflyersdk.com,PROXY
-DOMAIN,roovza.inapps.appsflyersdk.com,PROXY
-DOMAIN,roovza.launches.appsflyersdk.com,PROXY
-DOMAIN,roovza.skadsdk.appsflyersdk.com,PROXY
 DOMAIN,rss.4040940.xyz,PROXY
 DOMAIN,rss.datuan.dev,PROXY
 DOMAIN,rss.littlebaby.life,PROXY
@@ -1029,6 +1021,7 @@ DOMAIN-SUFFIX,adporn.cc,PROXY
 DOMAIN-SUFFIX,adpornu.xyz,PROXY
 DOMAIN-SUFFIX,ads-pixiv.net,PROXY
 DOMAIN-SUFFIX,ads-twitter.com,PROXY
+DOMAIN-SUFFIX,ads.yandex,PROXY
 DOMAIN-SUFFIX,adsadvisor.io,PROXY
 DOMAIN-SUFFIX,adsense.com,PROXY
 DOMAIN-SUFFIX,adsensecustomsearchads.com,PROXY
@@ -1043,6 +1036,7 @@ DOMAIN-SUFFIX,adskengpr.net,PROXY
 DOMAIN-SUFFIX,adtcc.com,PROXY
 DOMAIN-SUFFIX,adtidy.net,PROXY
 DOMAIN-SUFFIX,adtidy.org,PROXY
+DOMAIN-SUFFIX,adtrafficquality.google,PROXY
 DOMAIN-SUFFIX,adult-doujin-free-information-bureau.officialblog.jp,PROXY
 DOMAIN-SUFFIX,adult-h.com,PROXY
 DOMAIN-SUFFIX,adult-home-videos.com,PROXY
@@ -21731,6 +21725,7 @@ DOMAIN-SUFFIX,steelbrick.com,PROXY
 DOMAIN-SUFFIX,steemit.com,PROXY
 DOMAIN-SUFFIX,steezylist.com,PROXY
 DOMAIN-SUFFIX,steganos.com,PROXY
+DOMAIN-SUFFIX,stel.com,PROXY
 DOMAIN-SUFFIX,stellasora.global,PROXY
 DOMAIN-SUFFIX,stellasora.jp,PROXY
 DOMAIN-SUFFIX,stepdaughter.love,PROXY
@@ -23602,6 +23597,7 @@ DOMAIN-SUFFIX,v2.help,PROXY
 DOMAIN-SUFFIX,v2.hysteria.network,PROXY
 DOMAIN-SUFFIX,v2ex.co,PROXY
 DOMAIN-SUFFIX,v2ex.com,PROXY
+DOMAIN-SUFFIX,v2ex.pro,PROXY
 DOMAIN-SUFFIX,v2fly.org,PROXY
 DOMAIN-SUFFIX,v2ph.com,PROXY
 DOMAIN-SUFFIX,v2ray.com,PROXY
@@ -26328,11 +26324,16 @@ DOMAIN-SUFFIX,youtube.co.hu,PROXY
 DOMAIN-SUFFIX,youtube.co.id,PROXY
 DOMAIN-SUFFIX,youtube.co.il,PROXY
 DOMAIN-SUFFIX,youtube.co.in,PROXY
+DOMAIN-SUFFIX,youtube.co.it,PROXY
 DOMAIN-SUFFIX,youtube.co.jp,PROXY
 DOMAIN-SUFFIX,youtube.co.ke,PROXY
 DOMAIN-SUFFIX,youtube.co.kr,PROXY
 DOMAIN-SUFFIX,youtube.co.ma,PROXY
+DOMAIN-SUFFIX,youtube.co.me,PROXY
+DOMAIN-SUFFIX,youtube.co.ni,PROXY
+DOMAIN-SUFFIX,youtube.co.nl,PROXY
 DOMAIN-SUFFIX,youtube.co.nz,PROXY
+DOMAIN-SUFFIX,youtube.co.rs,PROXY
 DOMAIN-SUFFIX,youtube.co.th,PROXY
 DOMAIN-SUFFIX,youtube.co.tz,PROXY
 DOMAIN-SUFFIX,youtube.co.ug,PROXY
@@ -26350,6 +26351,7 @@ DOMAIN-SUFFIX,youtube.com.bo,PROXY
 DOMAIN-SUFFIX,youtube.com.br,PROXY
 DOMAIN-SUFFIX,youtube.com.by,PROXY
 DOMAIN-SUFFIX,youtube.com.co,PROXY
+DOMAIN-SUFFIX,youtube.com.cy,PROXY
 DOMAIN-SUFFIX,youtube.com.do,PROXY
 DOMAIN-SUFFIX,youtube.com.ec,PROXY
 DOMAIN-SUFFIX,youtube.com.ee,PROXY
@@ -26363,6 +26365,7 @@ DOMAIN-SUFFIX,youtube.com.hn,PROXY
 DOMAIN-SUFFIX,youtube.com.hr,PROXY
 DOMAIN-SUFFIX,youtube.com.jm,PROXY
 DOMAIN-SUFFIX,youtube.com.jo,PROXY
+DOMAIN-SUFFIX,youtube.com.kh,PROXY
 DOMAIN-SUFFIX,youtube.com.kw,PROXY
 DOMAIN-SUFFIX,youtube.com.lb,PROXY
 DOMAIN-SUFFIX,youtube.com.lv,PROXY
@@ -26395,6 +26398,7 @@ DOMAIN-SUFFIX,youtube.cr,PROXY
 DOMAIN-SUFFIX,youtube.cz,PROXY
 DOMAIN-SUFFIX,youtube.de,PROXY
 DOMAIN-SUFFIX,youtube.dk,PROXY
+DOMAIN-SUFFIX,youtube.ec,PROXY
 DOMAIN-SUFFIX,youtube.ee,PROXY
 DOMAIN-SUFFIX,youtube.es,PROXY
 DOMAIN-SUFFIX,youtube.fi,PROXY
@@ -26403,8 +26407,10 @@ DOMAIN-SUFFIX,youtube.ge,PROXY
 DOMAIN-SUFFIX,youtube.gr,PROXY
 DOMAIN-SUFFIX,youtube.gt,PROXY
 DOMAIN-SUFFIX,youtube.hk,PROXY
+DOMAIN-SUFFIX,youtube.hn,PROXY
 DOMAIN-SUFFIX,youtube.hr,PROXY
 DOMAIN-SUFFIX,youtube.hu,PROXY
+DOMAIN-SUFFIX,youtube.id,PROXY
 DOMAIN-SUFFIX,youtube.ie,PROXY
 DOMAIN-SUFFIX,youtube.in,PROXY
 DOMAIN-SUFFIX,youtube.iq,PROXY
@@ -26415,6 +26421,7 @@ DOMAIN-SUFFIX,youtube.jp,PROXY
 DOMAIN-SUFFIX,youtube.kr,PROXY
 DOMAIN-SUFFIX,youtube.kz,PROXY
 DOMAIN-SUFFIX,youtube.la,PROXY
+DOMAIN-SUFFIX,youtube.li,PROXY
 DOMAIN-SUFFIX,youtube.lk,PROXY
 DOMAIN-SUFFIX,youtube.lt,PROXY
 DOMAIN-SUFFIX,youtube.lu,PROXY
@@ -26456,6 +26463,7 @@ DOMAIN-SUFFIX,youtube.ua,PROXY
 DOMAIN-SUFFIX,youtube.ug,PROXY
 DOMAIN-SUFFIX,youtube.uy,PROXY
 DOMAIN-SUFFIX,youtube.vn,PROXY
+DOMAIN-SUFFIX,youtubebrandcast.com,PROXY
 DOMAIN-SUFFIX,youtubecisco.com,PROXY
 DOMAIN-SUFFIX,youtubeeducation.com,PROXY
 DOMAIN-SUFFIX,youtubefanfest.com,PROXY
@@ -26468,6 +26476,8 @@ DOMAIN-SUFFIX,youtubego.id,PROXY
 DOMAIN-SUFFIX,youtubego.in,PROXY
 DOMAIN-SUFFIX,youtubekids.com,PROXY
 DOMAIN-SUFFIX,youtubemobilesupport.com,PROXY
+DOMAIN-SUFFIX,youtubemusic.com,PROXY
+DOMAIN-SUFFIX,youtubetv.com,PROXY
 DOMAIN-SUFFIX,youversion.com,PROXY
 DOMAIN-SUFFIX,youversionapi.com,PROXY
 DOMAIN-SUFFIX,youwin.com,PROXY
