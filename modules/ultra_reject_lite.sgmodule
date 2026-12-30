@@ -1,5 +1,5 @@
 #!name=去广告精简版 (旗舰策略组专用)
-#!desc=Rules:929 Updated:12-29 12:06 Publisher:yukiriii | 绑定「🛡️ 广告拦截」可一键开关
+#!desc=Rules:949 Updated:12-30 10:22 Publisher:yukiriii | 绑定「🛡️ 广告拦截」可一键开关
 #!homepage=https://github.com/yukiriii/shadowrocket-rules
 #!system=ios
 
@@ -160,6 +160,7 @@ DOMAIN-SUFFIX,adstats.tencentmusic.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adstextview.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adstore-1252524079.file.myqcloud.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adstore-index-1252524079.file.myqcloud.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,adstrategy.biz.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adstudio-assets.scdn.co,🛡️ 广告拦截
 DOMAIN-SUFFIX,adtago.s3.amazonaws.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,adtrack.quark.cn,🛡️ 广告拦截
@@ -211,6 +212,7 @@ DOMAIN-SUFFIX,an.facebook.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analysis.chatglm.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,analysis.yozocloud.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,analytics-api.samsunghealthcn.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,analytics.map.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analytics.oceanengine.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analytics.pinterest.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,analytics.pointdrive.linkedin.com,🛡️ 广告拦截
@@ -273,6 +275,7 @@ DOMAIN-SUFFIX,bdapi-ads.realmemobile.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bdapi-in-ads.realmemobile.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bdapi.ads.oppomobile.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bdcdncnc.inter.71edge.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,bdlog.tanx.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,beacon-api.aliyuncs.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,beacon.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,beaconcdn.qq.com,🛡️ 广告拦截
@@ -282,12 +285,13 @@ DOMAIN-SUFFIX,bes-mtj.baidu.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bgg.baidu.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bianxian.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bid.shanghailingye.cn,🛡️ 广告拦截
-DOMAIN-SUFFIX,biz.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bj-td-menta-01-callback.advlion.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bj.ad.track.66mobi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,boost-cmp.hismarttv.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,bootpreload.uve.weibo.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,bootrealtime.uve.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,brandadsstatic.vivo.com.cn,🛡️ 广告拦截
+DOMAIN-SUFFIX,brandvideo.biz.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,browser.events.data.msn.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,browsercfg-drcn.cloud.dbankcloud.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,bsrv.qq.com,🛡️ 广告拦截
@@ -316,6 +320,7 @@ DOMAIN-SUFFIX,cdn.iads.unitychina.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,cdn.liftoff-creatives.io,🛡️ 广告拦截
 DOMAIN-SUFFIX,cdn.ynuf.aliapp.org,🛡️ 广告拦截
 DOMAIN-SUFFIX,cfg.imtt.qq.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,cheka.biz.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,chiq-cloud.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,ck.ads.oppomobile.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,click.chinaliftoff.io,🛡️ 广告拦截
@@ -389,6 +394,7 @@ DOMAIN-SUFFIX,events-drcn.op.dbankcloud.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,events.reddit.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,events.redditmedia.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,eventv1.leidong.rayenergytech.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,ex.m.jd.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,f-log-assistant.grammarly.io,🛡️ 广告拦截
 DOMAIN-SUFFIX,f-log-extension.grammarly.io,🛡️ 广告拦截
 DOMAIN-SUFFIX,fancyapi.com,🛡️ 广告拦截
@@ -470,6 +476,7 @@ DOMAIN-SUFFIX,iadmusicmat.music.126.net,🛡️ 广告拦截
 DOMAIN-SUFFIX,ifacelog.iqiyi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,ifs.tanx.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,ii.gdt.qq.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,im-x.jd.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,image-ad.sm.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,image.hpplay.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,images.outbrainimg.com,🛡️ 广告拦截
@@ -499,6 +506,7 @@ DOMAIN-SUFFIX,jpush.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,jpush.html5.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,jpush.io,🛡️ 广告拦截
 DOMAIN-SUFFIX,jswebcollects.kugou.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,kadmimage.biz.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,kde.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,kepler.jd.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,kl.67it.com,🛡️ 广告拦截
@@ -663,6 +671,8 @@ DOMAIN-SUFFIX,plbslog.umeng.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,pms.mb.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,policy.video.ptqy.gitv.tv,🛡️ 广告拦截
 DOMAIN-SUFFIX,pos.baidu.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,preload-click.uve.weibo.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,preload-impression.uve.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,prom-sdkv2.jysper.net,🛡️ 广告拦截
 DOMAIN-SUFFIX,promotion-partner.kuaishou.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,public.gdtimg.com,🛡️ 广告拦截
@@ -716,13 +726,17 @@ DOMAIN-SUFFIX,sdk.hzsanjiaomao.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdk.hzzfcm.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdk.markmedia.com.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdk.mobads.adwangmai.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,sdkaction.biz.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkapp.uve.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkauth.hpplay.cn,🛡️ 广告拦截
+DOMAIN-SUFFIX,sdkclick.biz.weibo.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,sdkclick.uve.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkconf.avlyun.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkconfig.ad.intl.xiaomi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkconfig.play.aiseet.atianqi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkconfig.video.qq.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkoptedge.chinanetcenter.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdkreport.e.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sdktmp.hubcloud.com.cn,🛡️ 广告拦截
@@ -737,6 +751,7 @@ DOMAIN-SUFFIX,sentry.music.163.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,service.changhong.upgrade2.huan.tv,🛡️ 广告拦截
 DOMAIN-SUFFIX,service.vmos.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,sf16-static.i18n-pglstatp.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,sh.jd.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,shihuo-new.log.shihuocdn.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,shihuo.log.shihuocdn.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,shouji.sogou.com,🛡️ 广告拦截
@@ -763,6 +778,7 @@ DOMAIN-SUFFIX,stats.wp.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,stg-data.ads.heytapmobi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,stun.hitv.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,success.ctobsnssdk.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,sugar.zhihu.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,supply.inmobicdn.net,🛡️ 广告拦截
 DOMAIN-SUFFIX,sv-video.play.aiseet.atianqi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,syh-imp.cdnjtzy.com,🛡️ 广告拦截
@@ -811,6 +827,7 @@ DOMAIN-SUFFIX,tnc3-bjlgy.snssdk.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,tnc3-bjlgy.toutiaoapi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,tobapplog.ctobsnssdk.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,toblog.ctobsnssdk.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,toblog.volceapplog.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,tpc.googlesyndication-cn.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,tpc.googlesyndication.com,🛡️ 广告拦截
@@ -887,11 +904,14 @@ DOMAIN-SUFFIX,vipgslb.hpplay.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,virusinfo-cloudscan-cn.heytapmobi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,vlion.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,vlive.qqvideo.tc.qq.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,vs.biz.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,vungle.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,w.l.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,w1.askwai.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,w1.gskwai.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,w1.kskwai.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,wbapp.mobile.sina.cn,🛡️ 广告拦截
+DOMAIN-SUFFIX,wbapp.uve.weibo.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,wcp.taobao.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,weather-community-drcn.weather.dbankcloud.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,webstat.qiumibao.com,🛡️ 广告拦截

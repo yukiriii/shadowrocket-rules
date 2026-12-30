@@ -1,5 +1,5 @@
 #!name=去广告精简版 (零误杀·防爆内存)
-#!desc=Rules:929 Updated:12-29 12:06 Publisher:yukiriii | AWAvenue+Sukka 零误杀防爆内存
+#!desc=Rules:949 Updated:12-30 10:22 Publisher:yukiriii | AWAvenue+Sukka 零误杀防爆内存
 #!homepage=https://github.com/yukiriii/shadowrocket-rules
 #!system=ios
 
@@ -160,6 +160,7 @@ DOMAIN-SUFFIX,adstats.tencentmusic.com,REJECT
 DOMAIN-SUFFIX,adstextview.qq.com,REJECT
 DOMAIN-SUFFIX,adstore-1252524079.file.myqcloud.com,REJECT
 DOMAIN-SUFFIX,adstore-index-1252524079.file.myqcloud.com,REJECT
+DOMAIN-SUFFIX,adstrategy.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,adstudio-assets.scdn.co,REJECT
 DOMAIN-SUFFIX,adtago.s3.amazonaws.com,REJECT
 DOMAIN-SUFFIX,adtrack.quark.cn,REJECT
@@ -211,6 +212,7 @@ DOMAIN-SUFFIX,an.facebook.com,REJECT
 DOMAIN-SUFFIX,analysis.chatglm.cn,REJECT
 DOMAIN-SUFFIX,analysis.yozocloud.cn,REJECT
 DOMAIN-SUFFIX,analytics-api.samsunghealthcn.com,REJECT
+DOMAIN-SUFFIX,analytics.map.qq.com,REJECT
 DOMAIN-SUFFIX,analytics.oceanengine.com,REJECT
 DOMAIN-SUFFIX,analytics.pinterest.com,REJECT
 DOMAIN-SUFFIX,analytics.pointdrive.linkedin.com,REJECT
@@ -273,6 +275,7 @@ DOMAIN-SUFFIX,bdapi-ads.realmemobile.com,REJECT
 DOMAIN-SUFFIX,bdapi-in-ads.realmemobile.com,REJECT
 DOMAIN-SUFFIX,bdapi.ads.oppomobile.com,REJECT
 DOMAIN-SUFFIX,bdcdncnc.inter.71edge.com,REJECT
+DOMAIN-SUFFIX,bdlog.tanx.com,REJECT
 DOMAIN-SUFFIX,beacon-api.aliyuncs.com,REJECT
 DOMAIN-SUFFIX,beacon.qq.com,REJECT
 DOMAIN-SUFFIX,beaconcdn.qq.com,REJECT
@@ -282,12 +285,13 @@ DOMAIN-SUFFIX,bes-mtj.baidu.com,REJECT
 DOMAIN-SUFFIX,bgg.baidu.com,REJECT
 DOMAIN-SUFFIX,bianxian.com,REJECT
 DOMAIN-SUFFIX,bid.shanghailingye.cn,REJECT
-DOMAIN-SUFFIX,biz.weibo.com,REJECT
 DOMAIN-SUFFIX,bj-td-menta-01-callback.advlion.com,REJECT
 DOMAIN-SUFFIX,bj.ad.track.66mobi.com,REJECT
 DOMAIN-SUFFIX,boost-cmp.hismarttv.com,REJECT
 DOMAIN-SUFFIX,bootpreload.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,bootrealtime.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,brandadsstatic.vivo.com.cn,REJECT
+DOMAIN-SUFFIX,brandvideo.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,browser.events.data.msn.cn,REJECT
 DOMAIN-SUFFIX,browsercfg-drcn.cloud.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,bsrv.qq.com,REJECT
@@ -316,6 +320,7 @@ DOMAIN-SUFFIX,cdn.iads.unitychina.cn,REJECT
 DOMAIN-SUFFIX,cdn.liftoff-creatives.io,REJECT
 DOMAIN-SUFFIX,cdn.ynuf.aliapp.org,REJECT
 DOMAIN-SUFFIX,cfg.imtt.qq.com,REJECT
+DOMAIN-SUFFIX,cheka.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,chiq-cloud.com,REJECT
 DOMAIN-SUFFIX,ck.ads.oppomobile.com,REJECT
 DOMAIN-SUFFIX,click.chinaliftoff.io,REJECT
@@ -389,6 +394,7 @@ DOMAIN-SUFFIX,events-drcn.op.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,events.reddit.com,REJECT
 DOMAIN-SUFFIX,events.redditmedia.com,REJECT
 DOMAIN-SUFFIX,eventv1.leidong.rayenergytech.com,REJECT
+DOMAIN-SUFFIX,ex.m.jd.com,REJECT
 DOMAIN-SUFFIX,f-log-assistant.grammarly.io,REJECT
 DOMAIN-SUFFIX,f-log-extension.grammarly.io,REJECT
 DOMAIN-SUFFIX,fancyapi.com,REJECT
@@ -470,6 +476,7 @@ DOMAIN-SUFFIX,iadmusicmat.music.126.net,REJECT
 DOMAIN-SUFFIX,ifacelog.iqiyi.com,REJECT
 DOMAIN-SUFFIX,ifs.tanx.com,REJECT
 DOMAIN-SUFFIX,ii.gdt.qq.com,REJECT
+DOMAIN-SUFFIX,im-x.jd.com,REJECT
 DOMAIN-SUFFIX,image-ad.sm.cn,REJECT
 DOMAIN-SUFFIX,image.hpplay.cn,REJECT
 DOMAIN-SUFFIX,images.outbrainimg.com,REJECT
@@ -499,6 +506,7 @@ DOMAIN-SUFFIX,jpush.cn,REJECT
 DOMAIN-SUFFIX,jpush.html5.qq.com,REJECT
 DOMAIN-SUFFIX,jpush.io,REJECT
 DOMAIN-SUFFIX,jswebcollects.kugou.com,REJECT
+DOMAIN-SUFFIX,kadmimage.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,kde.qq.com,REJECT
 DOMAIN-SUFFIX,kepler.jd.com,REJECT
 DOMAIN-SUFFIX,kl.67it.com,REJECT
@@ -663,6 +671,8 @@ DOMAIN-SUFFIX,plbslog.umeng.com,REJECT
 DOMAIN-SUFFIX,pms.mb.qq.com,REJECT
 DOMAIN-SUFFIX,policy.video.ptqy.gitv.tv,REJECT
 DOMAIN-SUFFIX,pos.baidu.com,REJECT
+DOMAIN-SUFFIX,preload-click.uve.weibo.com,REJECT
+DOMAIN-SUFFIX,preload-impression.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,prom-sdkv2.jysper.net,REJECT
 DOMAIN-SUFFIX,promotion-partner.kuaishou.com,REJECT
 DOMAIN-SUFFIX,public.gdtimg.com,REJECT
@@ -716,13 +726,17 @@ DOMAIN-SUFFIX,sdk.hzsanjiaomao.com,REJECT
 DOMAIN-SUFFIX,sdk.hzzfcm.com,REJECT
 DOMAIN-SUFFIX,sdk.markmedia.com.cn,REJECT
 DOMAIN-SUFFIX,sdk.mobads.adwangmai.com,REJECT
+DOMAIN-SUFFIX,sdkaction.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkapp.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkauth.hpplay.cn,REJECT
+DOMAIN-SUFFIX,sdkclick.biz.weibo.com,REJECT
+DOMAIN-SUFFIX,sdkclick.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkconf.avlyun.com,REJECT
 DOMAIN-SUFFIX,sdkconfig.ad.intl.xiaomi.com,REJECT
 DOMAIN-SUFFIX,sdkconfig.ad.xiaomi.com,REJECT
 DOMAIN-SUFFIX,sdkconfig.play.aiseet.atianqi.com,REJECT
 DOMAIN-SUFFIX,sdkconfig.video.qq.com,REJECT
+DOMAIN-SUFFIX,sdkmonitor.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,sdkoptedge.chinanetcenter.com,REJECT
 DOMAIN-SUFFIX,sdkreport.e.qq.com,REJECT
 DOMAIN-SUFFIX,sdktmp.hubcloud.com.cn,REJECT
@@ -737,6 +751,7 @@ DOMAIN-SUFFIX,sentry.music.163.com,REJECT
 DOMAIN-SUFFIX,service.changhong.upgrade2.huan.tv,REJECT
 DOMAIN-SUFFIX,service.vmos.cn,REJECT
 DOMAIN-SUFFIX,sf16-static.i18n-pglstatp.com,REJECT
+DOMAIN-SUFFIX,sh.jd.com,REJECT
 DOMAIN-SUFFIX,shihuo-new.log.shihuocdn.cn,REJECT
 DOMAIN-SUFFIX,shihuo.log.shihuocdn.cn,REJECT
 DOMAIN-SUFFIX,shouji.sogou.com,REJECT
@@ -763,6 +778,7 @@ DOMAIN-SUFFIX,stats.wp.com,REJECT
 DOMAIN-SUFFIX,stg-data.ads.heytapmobi.com,REJECT
 DOMAIN-SUFFIX,stun.hitv.com,REJECT
 DOMAIN-SUFFIX,success.ctobsnssdk.com,REJECT
+DOMAIN-SUFFIX,sugar.zhihu.com,REJECT
 DOMAIN-SUFFIX,supply.inmobicdn.net,REJECT
 DOMAIN-SUFFIX,sv-video.play.aiseet.atianqi.com,REJECT
 DOMAIN-SUFFIX,syh-imp.cdnjtzy.com,REJECT
@@ -811,6 +827,7 @@ DOMAIN-SUFFIX,tnc3-bjlgy.snssdk.com,REJECT
 DOMAIN-SUFFIX,tnc3-bjlgy.toutiaoapi.com,REJECT
 DOMAIN-SUFFIX,tobapplog.ctobsnssdk.com,REJECT
 DOMAIN-SUFFIX,toblog.ctobsnssdk.com,REJECT
+DOMAIN-SUFFIX,toblog.volceapplog.com,REJECT
 DOMAIN-SUFFIX,tpa-hcdn.iqiyi.com,REJECT
 DOMAIN-SUFFIX,tpc.googlesyndication-cn.com,REJECT
 DOMAIN-SUFFIX,tpc.googlesyndication.com,REJECT
@@ -887,11 +904,14 @@ DOMAIN-SUFFIX,vipgslb.hpplay.cn,REJECT
 DOMAIN-SUFFIX,virusinfo-cloudscan-cn.heytapmobi.com,REJECT
 DOMAIN-SUFFIX,vlion.cn,REJECT
 DOMAIN-SUFFIX,vlive.qqvideo.tc.qq.com,REJECT
+DOMAIN-SUFFIX,vs.biz.weibo.com,REJECT
 DOMAIN-SUFFIX,vungle.com,REJECT
 DOMAIN-SUFFIX,w.l.qq.com,REJECT
 DOMAIN-SUFFIX,w1.askwai.com,REJECT
 DOMAIN-SUFFIX,w1.gskwai.com,REJECT
 DOMAIN-SUFFIX,w1.kskwai.com,REJECT
+DOMAIN-SUFFIX,wbapp.mobile.sina.cn,REJECT
+DOMAIN-SUFFIX,wbapp.uve.weibo.com,REJECT
 DOMAIN-SUFFIX,wcp.taobao.com,REJECT
 DOMAIN-SUFFIX,weather-community-drcn.weather.dbankcloud.cn,REJECT
 DOMAIN-SUFFIX,webstat.qiumibao.com,REJECT

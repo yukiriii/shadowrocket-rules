@@ -1,30 +1,30 @@
 {
-  "updated_at_cst": "2026-12-29 12:06:25",
+  "updated_at_cst": "2026-12-30 10:22:55",
   "repository": "yukiriii/shadowrocket-rules",
   "modules": {
     "sr_reject_lite": {
       "file": "sr_reject_lite.sgmodule",
-      "rules": 929,
-      "pruned": 65,
-      "kb": 37.8
+      "rules": 949,
+      "pruned": 63,
+      "kb": 38.6
     },
     "ultra_reject_lite": {
       "file": "ultra_reject_lite.sgmodule",
-      "rules": 929,
-      "pruned": 65,
-      "kb": 50.5
+      "rules": 949,
+      "pruned": 63,
+      "kb": 51.6
     },
     "sr_reject_full": {
       "file": "sr_reject_full.sgmodule",
-      "rules": 244738,
-      "pruned": 2215,
-      "kb": 9963.7
+      "rules": 245064,
+      "pruned": 2224,
+      "kb": 9976.5
     },
     "sr_direct_list": {
       "file": "sr_direct_list.sgmodule",
-      "rules": 108351,
+      "rules": 108366,
       "pruned": 698,
-      "kb": 3555.3
+      "kb": 3555.8
     },
     "sr_proxy_list": {
       "file": "sr_proxy_list.sgmodule",
