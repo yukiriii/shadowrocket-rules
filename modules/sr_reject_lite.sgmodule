@@ -1,5 +1,5 @@
 #!name=去广告精简版 (零误杀·防爆内存)
-#!desc=Rules:949 Updated:12-30 10:22 Publisher:yukiriii | AWAvenue+Sukka 零误杀防爆内存
+#!desc=Rules:950 Updated:12-31 10:06 Publisher:yukiriii | AWAvenue+Sukka 零误杀防爆内存
 #!homepage=https://github.com/yukiriii/shadowrocket-rules
 #!system=ios
 
@@ -501,7 +501,6 @@ DOMAIN-SUFFIX,irc.qubiankeji.com,REJECT
 DOMAIN-SUFFIX,ixav-cse.avlyun.com,REJECT
 DOMAIN-SUFFIX,iyfbodn.com,REJECT
 DOMAIN-SUFFIX,janapi.jd.com,REJECT
-DOMAIN-SUFFIX,jiguang.cn,REJECT
 DOMAIN-SUFFIX,jpush.cn,REJECT
 DOMAIN-SUFFIX,jpush.html5.qq.com,REJECT
 DOMAIN-SUFFIX,jpush.io,REJECT
@@ -767,6 +766,8 @@ DOMAIN-SUFFIX,sms.ads.oppomobile.com,REJECT
 DOMAIN-SUFFIX,sngmta.qq.com,REJECT
 DOMAIN-SUFFIX,snowflake.qq.com,REJECT
 DOMAIN-SUFFIX,ssapi.anythinktech.com,REJECT
+DOMAIN-SUFFIX,ssp-sdk-api.jiguang.cn,REJECT
+DOMAIN-SUFFIX,ssp-sdk-status.jiguang.cn,REJECT
 DOMAIN-SUFFIX,staging-notify.sec.miui.com,REJECT
 DOMAIN-SUFFIX,stat.dongqiudi.com,REJECT
 DOMAIN-SUFFIX,stat.y.qq.com,REJECT

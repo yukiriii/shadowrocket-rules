@@ -1,5 +1,5 @@
 #!name=去广告精简版 (旗舰策略组专用)
-#!desc=Rules:949 Updated:12-30 10:22 Publisher:yukiriii | 绑定「🛡️ 广告拦截」可一键开关
+#!desc=Rules:950 Updated:12-31 10:06 Publisher:yukiriii | 绑定「🛡️ 广告拦截」可一键开关
 #!homepage=https://github.com/yukiriii/shadowrocket-rules
 #!system=ios
 
@@ -501,7 +501,6 @@ DOMAIN-SUFFIX,irc.qubiankeji.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,ixav-cse.avlyun.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,iyfbodn.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,janapi.jd.com,🛡️ 广告拦截
-DOMAIN-SUFFIX,jiguang.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,jpush.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,jpush.html5.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,jpush.io,🛡️ 广告拦截
@@ -767,6 +766,8 @@ DOMAIN-SUFFIX,sms.ads.oppomobile.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,sngmta.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,snowflake.qq.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,ssapi.anythinktech.com,🛡️ 广告拦截
+DOMAIN-SUFFIX,ssp-sdk-api.jiguang.cn,🛡️ 广告拦截
+DOMAIN-SUFFIX,ssp-sdk-status.jiguang.cn,🛡️ 广告拦截
 DOMAIN-SUFFIX,staging-notify.sec.miui.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,stat.dongqiudi.com,🛡️ 广告拦截
 DOMAIN-SUFFIX,stat.y.qq.com,🛡️ 广告拦截

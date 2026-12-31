@@ -1,5 +1,5 @@
 #!name=海外代理列表 (PROXY)
-#!desc=Rules:26775 Updated:12-30 10:22 Publisher:yukiriii | GFW+Loyalsoldier+全AI+AppleAI+TG IP
+#!desc=Rules:26788 Updated:12-31 10:06 Publisher:yukiriii | GFW+Loyalsoldier+全AI+AppleAI+TG IP
 #!homepage=https://github.com/yukiriii/shadowrocket-rules
 #!system=ios
 
@@ -1023,6 +1023,7 @@ DOMAIN-SUFFIX,ads-pixiv.net,PROXY
 DOMAIN-SUFFIX,ads-twitter.com,PROXY
 DOMAIN-SUFFIX,ads.yandex,PROXY
 DOMAIN-SUFFIX,adsadvisor.io,PROXY
+DOMAIN-SUFFIX,adsbygoogle.com,PROXY
 DOMAIN-SUFFIX,adsense.com,PROXY
 DOMAIN-SUFFIX,adsensecustomsearchads.com,PROXY
 DOMAIN-SUFFIX,adsenseformobileapps.com,PROXY
@@ -4054,6 +4055,7 @@ DOMAIN-SUFFIX,blurams.app,PROXY
 DOMAIN-SUFFIX,blurams.com,PROXY
 DOMAIN-SUFFIX,blylq.buzz,PROXY
 DOMAIN-SUFFIX,blz-contentstack.com,PROXY
+DOMAIN-SUFFIX,blzstatic.com,PROXY
 DOMAIN-SUFFIX,bm-bank.ru,PROXY
 DOMAIN-SUFFIX,bmdru.com,PROXY
 DOMAIN-SUFFIX,bmi.ir,PROXY
@@ -12621,6 +12623,7 @@ DOMAIN-SUFFIX,instgram.com,PROXY
 DOMAIN-SUFFIX,institut-tibetain.org,PROXY
 DOMAIN-SUFFIX,instituteofwar.org,PROXY
 DOMAIN-SUFFIX,insuyo.xyz,PROXY
+DOMAIN-SUFFIX,int-azure-api.net,PROXY
 DOMAIN-SUFFIX,intagram.com,PROXY
 DOMAIN-SUFFIX,intagrm.com,PROXY
 DOMAIN-SUFFIX,intc.com,PROXY
@@ -16469,6 +16472,7 @@ DOMAIN-SUFFIX,namethatporn.com,PROXY
 DOMAIN-SUFFIX,namethatpornad.com,PROXY
 DOMAIN-SUFFIX,namu.wiki,PROXY
 DOMAIN-SUFFIX,nan-net.com,PROXY
+DOMAIN-SUFFIX,nano.org,PROXY
 DOMAIN-SUFFIX,nanopool.org,PROXY
 DOMAIN-SUFFIX,nantobank.co.jp,PROXY
 DOMAIN-SUFFIX,nanyang.com,PROXY
@@ -17267,6 +17271,7 @@ DOMAIN-SUFFIX,nudekenya.com,PROXY
 DOMAIN-SUFFIX,nudelive.com,PROXY
 DOMAIN-SUFFIX,nudematurewomenpics.com,PROXY
 DOMAIN-SUFFIX,nudemilfporn.com,PROXY
+DOMAIN-SUFFIX,nudeov.com,PROXY
 DOMAIN-SUFFIX,nudes7.com,PROXY
 DOMAIN-SUFFIX,nudespree.com,PROXY
 DOMAIN-SUFFIX,nudeteen.org,PROXY
@@ -19185,6 +19190,7 @@ DOMAIN-SUFFIX,prostoporno.net,PROXY
 DOMAIN-SUFFIX,prostores.com,PROXY
 DOMAIN-SUFFIX,prostudiobeatscybersale.com,PROXY
 DOMAIN-SUFFIX,prothots.com,PROXY
+DOMAIN-SUFFIX,protobuf.dev,PROXY
 DOMAIN-SUFFIX,proton.me,PROXY
 DOMAIN-SUFFIX,protondb.com,PROXY
 DOMAIN-SUFFIX,protonmail.ch,PROXY
@@ -19753,6 +19759,7 @@ DOMAIN-SUFFIX,regex101.com,PROXY
 DOMAIN-SUFFIX,regiongold.com,PROXY
 DOMAIN-SUFFIX,registerhulu.com,PROXY
 DOMAIN-SUFFIX,registeridm.com,PROXY
+DOMAIN-SUFFIX,regprivate.ru,PROXY
 DOMAIN-SUFFIX,reiporno.com,PROXY
 DOMAIN-SUFFIX,relateiq.com,PROXY
 DOMAIN-SUFFIX,religionnews.com,PROXY
@@ -20382,6 +20389,7 @@ DOMAIN-SUFFIX,screenwisetrends.com,PROXY
 DOMAIN-SUFFIX,screenwisetrendspanel.com,PROXY
 DOMAIN-SUFFIX,screw-my-wife.com,PROXY
 DOMAIN-SUFFIX,scribd.com,PROXY
+DOMAIN-SUFFIX,scriptcat.org,PROXY
 DOMAIN-SUFFIX,scripts-for-ucoz.ru,PROXY
 DOMAIN-SUFFIX,scriptspot.com,PROXY
 DOMAIN-SUFFIX,scrolller.com,PROXY
@@ -21653,6 +21661,7 @@ DOMAIN-SUFFIX,starlink.com,PROXY
 DOMAIN-SUFFIX,starott.com,PROXY
 DOMAIN-SUFFIX,starp2p.com,PROXY
 DOMAIN-SUFFIX,starplus.com,PROXY
+DOMAIN-SUFFIX,starrails.com,PROXY
 DOMAIN-SUFFIX,starship-ent.com,PROXY
 DOMAIN-SUFFIX,starsze.icu,PROXY
 DOMAIN-SUFFIX,start.com,PROXY
@@ -23540,6 +23549,7 @@ DOMAIN-SUFFIX,ustream.tv,PROXY
 DOMAIN-SUFFIX,usvimosquito.com,PROXY
 DOMAIN-SUFFIX,usvimosquitoproject.com,PROXY
 DOMAIN-SUFFIX,utdstc.com,PROXY
+DOMAIN-SUFFIX,utopia.cool,PROXY
 DOMAIN-SUFFIX,utopianpal.com,PROXY
 DOMAIN-SUFFIX,uug22.com,PROXY
 DOMAIN-SUFFIX,uug23.com,PROXY
@@ -24258,6 +24268,7 @@ DOMAIN-SUFFIX,vmwsalesrewards.com,PROXY
 DOMAIN-SUFFIX,vmwservices.com,PROXY
 DOMAIN-SUFFIX,vmwxw.com,PROXY
 DOMAIN-SUFFIX,vnanchoi.ca,PROXY
+DOMAIN-SUFFIX,vneshtbank.ru,PROXY
 DOMAIN-SUFFIX,vnet.link,PROXY
 DOMAIN-SUFFIX,vnware.net,PROXY
 DOMAIN-SUFFIX,voa.gov,PROXY
@@ -25017,6 +25028,7 @@ DOMAIN-SUFFIX,willyporn.com,PROXY
 DOMAIN-SUFFIX,wilsoncenter.org,PROXY
 DOMAIN-SUFFIX,wimpmusic.com,PROXY
 DOMAIN-SUFFIX,windows-int.net,PROXY
+DOMAIN-SUFFIX,windows-ppe.net,PROXY
 DOMAIN-SUFFIX,windows.com,PROXY
 DOMAIN-SUFFIX,windows.net,PROXY
 DOMAIN-SUFFIX,windows.nl,PROXY
@@ -25134,6 +25146,7 @@ DOMAIN-SUFFIX,wordpress.org,PROXY
 DOMAIN-SUFFIX,wordpress.tv,PROXY
 DOMAIN-SUFFIX,work2icu.org,PROXY
 DOMAIN-SUFFIX,workatruna.com,PROXY
+DOMAIN-SUFFIX,workbuddy.ai,PROXY
 DOMAIN-SUFFIX,workerempowerment.org,PROXY
 DOMAIN-SUFFIX,workers.dev,PROXY
 DOMAIN-SUFFIX,workplace.com,PROXY
