@@ -1,5 +1,5 @@
 #!name=海外代理列表 (PROXY)
-#!desc=Rules:26788 Updated:12-31 10:06 Publisher:yukiriii | GFW+Loyalsoldier+全AI+AppleAI+TG IP
+#!desc=Rules:26789 Updated:01-01 10:22 Publisher:yukiriii | GFW+Loyalsoldier+全AI+AppleAI+TG IP
 #!homepage=https://github.com/yukiriii/shadowrocket-rules
 #!system=ios
 
@@ -23051,6 +23051,7 @@ DOMAIN-SUFFIX,tsumino.com,PROXY
 DOMAIN-SUFFIX,tsundora.com,PROXY
 DOMAIN-SUFFIX,tsuradou.noonvob.com,PROXY
 DOMAIN-SUFFIX,tsyum.com,PROXY
+DOMAIN-SUFFIX,tt.ru,PROXY
 DOMAIN-SUFFIX,tt1069.com,PROXY
 DOMAIN-SUFFIX,ttcdn-us.com,PROXY
 DOMAIN-SUFFIX,ttl.com.tw,PROXY

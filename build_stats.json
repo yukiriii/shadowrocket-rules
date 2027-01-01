@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2026-12-31 10:06:31",
+  "updated_at_cst": "2027-01-01 10:22:22",
   "repository": "yukiriii/shadowrocket-rules",
   "modules": {
     "sr_reject_lite": {
@@ -16,19 +16,19 @@
     },
     "sr_reject_full": {
       "file": "sr_reject_full.sgmodule",
-      "rules": 245164,
-      "pruned": 2237,
-      "kb": 9980.4
+      "rules": 245926,
+      "pruned": 2230,
+      "kb": 10010.4
     },
     "sr_direct_list": {
       "file": "sr_direct_list.sgmodule",
-      "rules": 108366,
+      "rules": 108413,
       "pruned": 698,
-      "kb": 3555.8
+      "kb": 3557.4
     },
     "sr_proxy_list": {
       "file": "sr_proxy_list.sgmodule",
-      "rules": 26788,
+      "rules": 26789,
       "pruned": 239,
       "kb": 903.0
     },
