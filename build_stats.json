@@ -1,5 +1,5 @@
 {
-  "updated_at_cst": "2027-01-01 10:22:22",
+  "updated_at_cst": "2027-01-02 10:23:27",
   "repository": "yukiriii/shadowrocket-rules",
   "modules": {
     "sr_reject_lite": {
@@ -16,9 +16,9 @@
     },
     "sr_reject_full": {
       "file": "sr_reject_full.sgmodule",
-      "rules": 245926,
-      "pruned": 2230,
-      "kb": 10010.4
+      "rules": 246296,
+      "pruned": 2225,
+      "kb": 10024.9
     },
     "sr_direct_list": {
       "file": "sr_direct_list.sgmodule",
